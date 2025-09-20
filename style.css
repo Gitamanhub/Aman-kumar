@@ -1,0 +1,88 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Table Styling */
+.car-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  background: white;
+}
+
+.car-table th, 
+.car-table td {
+  padding: 15px;
+  text-align: center;
+}
+
+.car-table thead {
+  background: #2c3e50;
+  color: white;
+}
+
+.car-table tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+.car-table tr:hover {
+  background: #dff9fb;
+  cursor: pointer;
+}
+
+/* Image Styling */
+.car-image {
+  display: flex;
+  justify-content: center;
+}
+
+.car-image img {
+  width: 800px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+/* Footer Styling */
+footer {
+  margin-top: 40px;
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+footer h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  color: #f39c12;
+}
+
+footer p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+footer a {
+  color: #1abc9c;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
